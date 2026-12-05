@@ -1,0 +1,8 @@
+*.key
+*.crt
+*.csr
+*.srl
+kubeconfig
+*.tgz
+*.tar
+.DS_Store
