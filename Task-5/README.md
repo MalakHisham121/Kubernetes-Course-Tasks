@@ -24,4 +24,17 @@
 11- <img width="1292" height="132" alt="image" src="https://github.com/user-attachments/assets/d1b7d25e-1e28-4532-9c67-d9cf65a65682" />
 
 
-12- 
+12- <img width="944" height="172" alt="image" src="https://github.com/user-attachments/assets/63a15bf3-f63f-4d5e-8f1b-0cbb734f2225" />
+
+13-<img width="1183" height="92" alt="image" src="https://github.com/user-attachments/assets/d3b6314f-964e-4eca-aa1b-dac1c86bc8d3" />
+
+14 - 
+<img width="927" height="124" alt="image" src="https://github.com/user-attachments/assets/8cab2aec-cbc7-4acc-aabb-89aa315b3ad3" />
+
+
+15- <img width="1294" height="125" alt="image" src="https://github.com/user-attachments/assets/688e3856-d75f-47d4-be78-e6e2fd8b05f2" />
+
+
+
+
+
