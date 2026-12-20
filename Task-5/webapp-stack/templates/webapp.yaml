@@ -23,7 +23,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
       - name: webapp-api
-        image: webapp-api:task3
+        image: "{{ .Values.app.image.repository }}:{{ .Values.app.image.tag }}"
         imagePullPolicy: IfNotPresent
         lifecycle:
           preStop:
