@@ -1,11 +1,11 @@
 app:
-  readinessPath: /health
+  readinessPath: /ready
   pdb:
     minAvailable: 1
   replicaCount: 2
   image:
     repository: webapp-api
-    tag: task3
+    tag: task5
 
 mysqlWrite:
   replicaCount: 1
